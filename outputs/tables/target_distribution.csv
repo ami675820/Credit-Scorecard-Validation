@@ -1,0 +1,3 @@
+class_label,target_bad,count,share
+good,0,700,0.7
+bad,1,300,0.3

@@ -1,0 +1,47 @@
+{
+  "processed_path": "C:\\Users\\DELL\\Downloads\\01_credit_scorecard_validation\\data\\processed\\german_credit_processed.csv",
+  "test_metrics": {
+    "auc": 0.7879761904761904,
+    "ks": 0.48095238095238096,
+    "ks_threshold": 0.2524071771644323,
+    "gini": 0.5759523809523808,
+    "precision": 0.6756756756756757,
+    "recall": 0.4166666666666667,
+    "f1": 0.5154639175257731,
+    "true_negative": 128,
+    "false_positive": 12,
+    "false_negative": 35,
+    "true_positive": 25
+  },
+  "train_metrics": {
+    "auc": 0.8169791666666667,
+    "ks": 0.5029761904761905,
+    "ks_threshold": 0.2684468482022751,
+    "gini": 0.6339583333333334,
+    "precision": 0.660377358490566,
+    "recall": 0.4375,
+    "f1": 0.5263157894736842,
+    "true_negative": 506,
+    "false_positive": 54,
+    "false_negative": 135,
+    "true_positive": 105
+  },
+  "psi": 0.11028411719829896,
+  "psi_label": "moderate drift",
+  "recommendation": "Rejected",
+  "selected_features": [
+    "checking_status",
+    "credit_history",
+    "savings_status",
+    "duration_months",
+    "purpose",
+    "property_type",
+    "employment_status",
+    "other_installment_plans",
+    "housing",
+    "credit_amount",
+    "personal_status_sex",
+    "foreign_worker"
+  ],
+  "calibration_note": "Sigmoid calibration was applied because the uncalibrated logistic output showed a meaningful alignment gap of 0.140 against observed training bad rates."
+}

@@ -1,0 +1,6 @@
+category,severity,finding,implication
+Overfitting,Low,Train-test AUC gap is 0.029.,Large gaps suggest the replicated scorecard may not generalize consistently to new production populations.
+Stability,Medium,Portfolio drift PSI is 0.110.,"Population drift above policy thresholds implies monitoring, recalibration, or redevelopment may be needed."
+Multicollinearity,Low,Maximum VIF is 1.35.,Higher multicollinearity weakens coefficient stability and can complicate factor-level interpretation.
+Data leakage,High,"Source-data screening completed using duplication, IV, and raw correlation checks.",Any high-severity leakage finding would block approval until lineage and source controls are remediated.
+Sensitivity,Medium,Worst stressed AUC delta is -0.062.,Material degradation under reasonable perturbations implies score dependence on unstable development choices.

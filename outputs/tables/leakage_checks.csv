@@ -1,0 +1,4 @@
+check,result,severity,observation
+Duplicate feature rows,0.00%,Low,No material duplication pattern observed.
+Suspiciously high IV features,checking_status,High,Very high IV can indicate target proxying or leakage and needs challenge review.
+Numeric target correlation screen,None,Low,No numeric variable showed extreme direct correlation with the bad-rate target.
